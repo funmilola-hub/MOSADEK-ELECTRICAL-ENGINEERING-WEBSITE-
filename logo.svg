@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mosadek Electrical Engineering mark">
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#171717"/>
+  <path d="M36 9 18 35h13l-4 20 20-30H34l2-16Z" fill="#d62630"/>
+  <path d="M8 22h8M48 42h8M22 8v6M42 50v6" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity=".78"/>
+</svg>
